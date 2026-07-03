@@ -1,0 +1,9 @@
+# Hugo build output — Cloudflare recreates this on every build; do not commit.
+# https://gohugo.io/host-and-deploy/host-on-cloudflare/
+/public/
+
+# Hugo build artifacts & cache
+/resources/_gen/
+/.hugo_build.lock
+.cache/
+hugo_stats.json

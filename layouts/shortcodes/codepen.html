@@ -1,0 +1,10 @@
+{{- $user := .Get 0 -}}
+{{- $slug := .Get 1 -}}
+{{- $height := or (.Get 2) "400" -}}
+{{- $tab := or (.Get 3) "result" -}}
+<iframe height="{{ $height }}" style="width: 100%;" scrolling="no"
+  title="CodePen embed {{ $slug }}" loading="lazy"
+  src="https://codepen.io/{{ $user }}/embed/{{ $slug }}?default-tab={{ $tab }}"
+  frameborder="no" allowtransparency="true" allowfullscreen="true">
+  See the <a href="https://codepen.io/{{ $user }}/pen/{{ $slug }}">Pen</a> on CodePen.
+</iframe>

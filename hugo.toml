@@ -1,6 +1,6 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://mauronunes.dev/'
 locale = 'en-us'
-title = 'My New Hugo Project'
+title = 'Mauro Nunes'
 theme = 'hugo-bearblog'
 [caches]
   [caches.images]
