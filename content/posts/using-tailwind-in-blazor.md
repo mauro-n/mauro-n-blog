@@ -23,6 +23,8 @@ The instructions are taken as they are from the [official Tailwind installation 
 ### Prepare your project
 Create a folder called "Style" in the root of your project, and create a file called ```input.css```; in it, put the Tailwind directive ```@import "tailwindcss";```
 
+![New Style Folder](/style-folder.png)
+
 ### Installing Tailwind
 Run the following commands to install Tailwind. They should be executed in order inside your project folder (not the solution folder!).
 ```bash
