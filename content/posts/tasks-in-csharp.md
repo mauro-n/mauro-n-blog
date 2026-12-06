@@ -67,3 +67,5 @@ The async keyword in the method declaration makes the compiler generate a state 
 ### Conclusion
 
 Tasks and the asynchronous processing mechanisms of c# are very elegant solutions to extract the most out of a machine's resources under load, and it's important to understand these concepts when scaling any kind of application.
+
+There's still a lot to cover on this topic, like task cancellation, accessing memory shared data, task exception handling.. I'll be posting more on those topics on the future.
