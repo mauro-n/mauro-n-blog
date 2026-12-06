@@ -8,7 +8,7 @@ title = 'Tasks in C#'
 
 Tasks in C# represent a task that will be completed in the future. They are usually used for concurrent execution of code, for example:
 
-```
+```csharp
 var stopwatch = new Stopwatch();
 stopwatch.Start();
 
@@ -31,7 +31,7 @@ Starting a task doesn't create a new thread by default, the threads are already 
 
 You can request to start a task on a new thread (outside the pool), if you mark it as LongRunning:
 
-```
+```csharp
 using System.Threading.Tasks;
 
 var t4 = Task.Factory.StartNew(
@@ -51,7 +51,7 @@ In a web application for example, while a method is waiting for an I/O operation
 
 Consider the following code:
 
-```
+```csharp
 public async Task<IEnumerable<Invoice>> GetInvoices() {
     var result = await Invoices.ToListAsync();
     return result;
